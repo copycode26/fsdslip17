@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        font-family: Arial;
+        background: linear-gradient(to right, #4facfe, #00f2fe);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .container {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        width: 300px;
+        text-align: center;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      }
+
+      input {
+        width: 90%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+
+      button {
+        width: 95%;
+        padding: 10px;
+        background: #4facfe;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #00c6ff;
+      }
+
+      small {
+        color: red;
+        font-size: 12px;
+      }
+
+      #successMsg {
+        color: green;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Login</h2>
+
+      <form id="loginForm">
+        <input type="text" id="email" placeholder="Email" /><br />
+        <small id="emailError"></small>
+
+        <input type="password" id="password" placeholder="Password" /><br />
+        <small id="passError"></small>
+
+        <button type="submit">Login</button>
+      </form>
+
+      <p id="successMsg"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
